@@ -10,7 +10,7 @@ Construyo sistemas completos con **Java + Spring Boot** y **Angular**, y apps m�
 |---|---|---|
 | **Archivo Municipal** · [backend](https://github.com/Tade17/archivo_backend) · [frontend](https://github.com/Tade17/archivo_frontend) | Sistema de gestión documental para la Municipalidad Distrital de San José: expedientes con ubicación física, búsqueda dentro de documentos escaneados (OCR), préstamos y auditoría. Validado por el área de TI. | Spring Boot · Angular · PostgreSQL · FastAPI · Docker |
 | **FitTrack** · [código](https://github.com/Tade17/gym-tracker) · [demo](https://gleaming-marzipan-455d12.netlify.app) | PWA offline-first para registrar entrenamientos, nutrición y progreso corporal. | React · TypeScript · Vite · Tailwind CSS |
-| **Tesis: predicción de precios agrícolas** | Pronóstico de precios a 14 días para una empresa agroindustrial; en backtesting, la decisión de compra mejoró el portafolio en 40.73%. | Python · Prophet · ARIMA · scikit-learn · PostgreSQL · Streamlit |
+| **Tesis: predicción de precios y estacionalidad agrícola** | Pronóstico de precios a 14 días para una empresa agroindustrial; en backtesting, la decisión de compra mejoró el portafolio en 40.73%. | Python · Prophet · ARIMA · scikit-learn · PostgreSQL · Streamlit |
 
 ## Tecnologías
 
